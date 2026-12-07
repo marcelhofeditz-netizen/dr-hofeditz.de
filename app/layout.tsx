@@ -10,6 +10,7 @@ import { Nav } from '@/components/Nav'
 import { Footer } from '@/components/Footer'
 import { DocFloat } from '@/components/DocFloat'
 import { LocaleProvider } from '@/lib/locale-context'
+import { Analytics } from '@vercel/analytics/next'
 
 
 const BASE_URL = 'https://www.dr-hofeditz.de'
@@ -193,6 +194,7 @@ export default function RootLayout({
           <Footer />
           <DocFloat />
         </LocaleProvider>
+        <Analytics />
       </body>
     </html>
   )
