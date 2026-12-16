@@ -11,6 +11,7 @@ import { Footer } from '@/components/Footer'
 import { DocFloat } from '@/components/DocFloat'
 import { LocaleProvider } from '@/lib/locale-context'
 import { Analytics } from '@vercel/analytics/next'
+import Script from "next/script";
 
 
 const BASE_URL = 'https://www.dr-hofeditz.de'
@@ -195,6 +196,7 @@ export default function RootLayout({
           <DocFloat />
         </LocaleProvider>
         <Analytics />
+        <Script src="https://www.vibe-league.com/t.js" strategy="afterInteractive" />
       </body>
     </html>
   )
