@@ -23,9 +23,9 @@ const SECTIONS: { title: string; paragraphs: string[] }[] = [
     ],
   },
   {
-    title: '3. Keine Cookies, kein Tracking, Schriften lokal',
+    title: '3. Keine Cookies, cookielose Reichweitenmessung, Schriften lokal',
     paragraphs: [
-      'Wir setzen keine Cookies und keine Analyse- oder Werbedienste ein. In Ihrem Browser speichern wir nur Ihre Sprachauswahl (localStorage „locale“), damit die Seite in Ihrer Sprache erscheint; das ist für den von Ihnen gewünschten Dienst unbedingt erforderlich (§ 25 Abs. 2 Nr. 2 TDDDG). Die Schriftart wird von unserem eigenen Server ausgeliefert; es besteht keine Verbindung zu Google Fonts.',
+      'Wir setzen keine Cookies und keine Werbedienste ein. Für eine anonyme Reichweitenmessung zählen wir Seitenaufrufe ohne Cookies mit Vercel Web Analytics und einem eigenen Zähler (Speicherung bei Supabase in der EU): aufgerufene Seite, Herkunftsseite, Gerätetyp, Browser, Betriebssystem und Sprache. Die IP-Adresse wird nicht gespeichert, sondern nur für einen täglich wechselnden, nicht rückrechenbaren Hash genutzt; die Rohdaten löschen wir nach spätestens 400 Tagen (Art. 6 Abs. 1 lit. f DSGVO). In Ihrem Browser speichern wir nur Ihre Sprachauswahl (localStorage „locale“), damit die Seite in Ihrer Sprache erscheint; das ist für den von Ihnen gewünschten Dienst unbedingt erforderlich (§ 25 Abs. 2 Nr. 2 TDDDG). Die Schriftart wird von unserem eigenen Server ausgeliefert; es besteht keine Verbindung zu Google Fonts.',
     ],
   },
   {
